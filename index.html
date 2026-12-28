@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日护身符 - Daily Charm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 每日护身符</h1>
+            <p class="subtitle">抽一个今日好运符号，全是好签，没有坏签</p>
+        </header>
+
+        <main>
+            <div class="charm-display" id="charmDisplay">
+                <div class="charm-symbol" id="charmSymbol">✨</div>
+                <div class="charm-name" id="charmName">点击下方按钮抽取</div>
+                <div class="charm-desc" id="charmDesc">今天的运气正在路上...</div>
+            </div>
+
+            <button class="draw-btn" id="drawBtn" onclick="drawCharm()">
+                🎲 抽取今日护身符
+            </button>
+
+            <div class="history">
+                <h3>📜 今日已抽到的护身符</h3>
+                <div id="historyList" class="history-list">
+                    <p class="empty">还没有抽取记录</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>💫 每天都可以来抽一次，收藏你的幸运</p>
+            <p class="credit">Made with ❤️ by Fuloyi</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
